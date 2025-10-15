@@ -1,0 +1,522 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* ============================================== */
+/* ---   كود الأنيميشن لقسم Home   --- */
+/* ============================================== */
+
+@keyframes hero-gradient-animation {
+    0% {
+        --y-0: 16%; --c-0: hsla(265, 73%, 45%, 1); --s-start-0: 9%; --s-end-0: 58.89%; --x-0: 13%; --c-1: hsla(345, 88%, 31%, 0.91); --y-1: 89%; --s-start-1: 9%; --s-end-1: 58.89%; --x-1: 14%; --x-2: 23%; --c-2: hsla(264, 73%, 3%, 1); --s-start-2: 2%; --s-end-2: 60%; --y-2: 23%;
+    }
+    100% {
+        --y-0: 18%; --c-0: hsla(260, 85%, 32%, 1); --s-start-0: 4%; --s-end-0: 60%; --x-0: 95%; --c-1: hsla(293, 68%, 43%, 1); --y-1: 47%; --s-start-1: 4.59%; --s-end-1: 60%; --x-1: 97%; --x-2: 92%; --c-2: hsla(27.79, 87%, 37%, 1); --s-start-2: 4%; --s-end-2: 73%; --y-2: 91%;
+    }
+}
+@property --y-0 { syntax: '<percentage>'; inherits: false; initial-value: 16% } @property --c-0 { syntax: '<color>'; inherits: false; initial-value: hsla(265, 73%, 45%, 1) } @property --s-start-0 { syntax: '<percentage>'; inherits: false; initial-value: 9% } @property --s-end-0 { syntax: '<percentage>'; inherits: false; initial-value: 58.89% } @property --x-0 { syntax: '<percentage>'; inherits: false; initial-value: 13% } @property --c-1 { syntax: '<color>'; inherits: false; initial-value: hsla(345, 88%, 31%, 0.91) } @property --y-1 { syntax: '<percentage>'; inherits: false; initial-value: 89% } @property --s-start-1 { syntax: '<percentage>'; inherits: false; initial-value: 9% } @property --s-end-1 { syntax: '<percentage>'; inherits: false; initial-value: 58.89% } @property --x-1 { syntax: '<percentage>'; inherits: false; initial-value: 14% } @property --x-2 { syntax: '<percentage>'; inherits: false; initial-value: 23% } @property --c-2 { syntax: '<color>'; inherits: false; initial-value: hsla(264, 73%, 3%, 1) } @property --s-start-2 { syntax: '<percentage>'; inherits: false; initial-value: 2% } @property --s-end-2 { syntax: '<percentage>'; inherits: false; initial-value: 60% } @property --y-2 { syntax: '<percentage>'; inherits: false; initial-value: 23% }
+
+/* ============================================== */
+/* ---   كود الأنيميشن لقسم Skills   --- */
+/* ============================================== */
+
+@keyframes skills-gradient-animation {
+    0% {
+        --sk-x-0: 49%; --sk-s-start-0: 9.2491%; --sk-s-end-0: 15.387%; --sk-y-0: 47%; --sk-c-0: hsla(178.67, 100%, 50%, 1); --sk-x-1: 49%; --sk-y-1: 47%; --sk-c-1: hsla(178.67, 100%, 50%, 1); --sk-s-start-1: 9.2491%; --sk-s-end-1: 15.387%; --sk-s-start-2: 9.2491%; --sk-s-end-2: 26.736%; --sk-y-2: 64%; --sk-c-2: hsla(335.20, 85%, 54%, 1); --sk-x-2: 51%;
+    }
+    100% {
+        --sk-x-0: 49%; --sk-s-start-0: 9.2491%; --sk-s-end-0: 15.387%; --sk-y-0: 47%; --sk-c-0: hsla(178.67, 90%, 76%, 1); --sk-x-1: 65%; --sk-y-1: 50%; --sk-c-1: hsla(178.67, 61%, 40%, 1); --sk-s-start-1: 9.2491%; --sk-s-end-1: 15.387%; --sk-s-start-2: 9.2491%; --sk-s-end-2: 15.387%; --sk-y-2: 39%; --sk-c-2: hsla(316.32, 100%, 63%, 1); --sk-x-2: 59%;
+    }
+}
+@property --sk-x-0 { syntax: '<percentage>'; inherits: false; initial-value: 49% } @property --sk-s-start-0 { syntax: '<percentage>'; inherits: false; initial-value: 9.2491% } @property --sk-s-end-0 { syntax: '<percentage>'; inherits: false; initial-value: 15.387% } @property --sk-y-0 { syntax: '<percentage>'; inherits: false; initial-value: 47% } @property --sk-c-0 { syntax: '<color>'; inherits: false; initial-value: hsla(178.67, 100%, 50%, 1) } @property --sk-x-1 { syntax: '<percentage>'; inherits: false; initial-value: 49% } @property --sk-y-1 { syntax: '<percentage>'; inherits: false; initial-value: 47% } @property --sk-c-1 { syntax: '<color>'; inherits: false; initial-value: hsla(178.67, 100%, 50%, 1) } @property --sk-s-start-1 { syntax: '<percentage>'; inherits: false; initial-value: 9.2491% } @property --sk-s-end-1 { syntax: '<percentage>'; inherits: false; initial-value: 15.387% } @property --sk-s-start-2 { syntax: '<percentage>'; inherits: false; initial-value: 9.2491% } @property --sk-s-end-2 { syntax: '<percentage>'; inherits: false; initial-value: 26.736% } @property --sk-y-2 { syntax: '<percentage>'; inherits: false; initial-value: 64% } @property --sk-c-2 { syntax: '<color>'; inherits: false; initial-value: hsla(335.20, 85%, 54%, 1) } @property --sk-x-2 { syntax: '<percentage>'; inherits: false; initial-value: 51% }
+
+/* ============================================== */
+/* ---   كود الأنيميشن لقسم Courses   --- */
+/* ============================================== */
+
+@keyframes courses-gradient-animation {
+    0% {
+        --co-y-0: 93%; --co-x-0: 93%; --co-c-0: hsla(212, 0%, 0%, 1); --co-s-start-0: 14.48%; --co-s-end-0: 72%; --co-c-1: hsla(212, 0%, 0%, 1); --co-s-start-1: 0%; --co-s-end-1: 45%; --co-y-1: 9%; --co-x-1: 26%; --co-c-2: hsla(166.10, 94%, 19%, 1); --co-y-2: 79%; --co-s-start-2: 2.92%; --co-s-end-2: 22.38%; --co-x-2: 15%; --co-s-start-3: 3.98%; --co-s-end-3: 47.58%; --co-x-3: 40%; --co-c-3: hsla(166.10, 94%, 19%, 1); --co-y-3: 104%; --co-c-4: hsla(166.10, 94%, 19%, 1); --co-y-4: 60%; --co-s-start-4: 2.39%; --co-s-end-4: 29.30%; --co-x-4: 0%; --co-y-5: 37%; --co-x-5: 92%; --co-s-start-5: 2.92%; --co-s-end-5: 22.38%; --co-c-5: hsla(166.10, 94%, 19%, 1); --co-y-6: 16%; --co-x-6: 101%; --co-c-6: hsla(166.10, 94%, 19%, 1); --co-s-start-6: 13.17%; --co-s-end-6: 31.74%; --co-y-7: 13%; --co-s-start-7: 1%; --co-s-end-7: 31%; --co-c-7: hsla(166.10, 94%, 19%, 1); --co-x-7: 90%; --co-s-start-8: 3.98%; --co-s-end-8: 13.10%; --co-x-8: 104%; --co-y-8: 56%; --co-c-8: hsla(166.10, 94%, 19%, 1); --co-s-start-9: 18.59%; --co-s-end-9: 31%; --co-y-9: 19%; --co-x-9: 97%; --co-c-9: hsla(166.10, 94%, 19%, 1);
+    }
+    100% {
+        --co-y-0: 9%; --co-x-0: 7%; --co-c-0: hsla(306, 0%, 0%, 1); --co-s-start-0: 2.39%; --co-s-end-0: 43.90%; --co-c-1: hsla(306, 0%, 0%, 1); --co-s-start-1: 9%; --co-s-end-1: 54.80%; --co-y-1: 93%; --co-x-1: 96%; --co-c-2: hsla(154.97, 100%, 43%, 0.7); --co-y-2: 103%; --co-s-start-2: 3%; --co-s-end-2: 26.72%; --co-x-2: -2%; --co-s-start-3: 2.39%; --co-s-end-3: 32.06%; --co-x-3: 33%; --co-c-3: hsla(154.97, 100%, 43%, 0.7); --co-y-3: 82%; --co-c-4: hsla(154.97, 100%, 43%, 0.7); --co-y-4: 81%; --co-s-start-4: 4.40%; --co-s-end-4: 37.23%; --co-x-4: 37%; --co-y-5: 99%; --co-x-5: 54%; --co-s-start-5: 3%; --co-s-end-5: 32.53%; --co-c-5: hsla(154.97, 100%, 43%, 0.7); --co-y-6: 43%; --co-x-6: 104%; --co-c-6: hsla(154.97, 100%, 43%, 0.7); --co-s-start-6: 6%; --co-s-end-6: 42.50%; --co-y-7: -16%; --co-s-start-7: 5%; --co-s-end-7: 13.10%; --co-c-7: hsla(154.97, 100%, 43%, 0.7); --co-x-7: 104%; --co-s-start-8: 2.39%; --co-s-end-8: 27.14%; --co-x-8: 97%; --co-y-8: 30%; --co-c-8: hsla(154.97, 100%, 43%, 0.7); --co-s-start-9: 5%; --co-s-end-9: 21.32%; --co-y-9: 4%; --co-x-9: 78%; --co-c-9: hsla(219, 83%, 23%, 0.59);
+    }
+}
+@property --co-y-0 { syntax: '<percentage>'; inherits: false; initial-value: 93% } @property --co-x-0 { syntax: '<percentage>'; inherits: false; initial-value: 93% } @property --co-c-0 { syntax: '<color>'; inherits: false; initial-value: hsla(212, 0%, 0%, 1) } @property --co-s-start-0 { syntax: '<percentage>'; inherits: false; initial-value: 14.48% } @property --co-s-end-0 { syntax: '<percentage>'; inherits: false; initial-value: 72% } @property --co-c-1 { syntax: '<color>'; inherits: false; initial-value: hsla(212, 0%, 0%, 1) } @property --co-s-start-1 { syntax: '<percentage>'; inherits: false; initial-value: 0% } @property --co-s-end-1 { syntax: '<percentage>'; inherits: false; initial-value: 45% } @property --co-y-1 { syntax: '<percentage>'; inherits: false; initial-value: 9% } @property --co-x-1 { syntax: '<percentage>'; inherits: false; initial-value: 26% } @property --co-c-2 { syntax: '<color>'; inherits: false; initial-value: hsla(166.10, 94%, 19%, 1) } @property --co-y-2 { syntax: '<percentage>'; inherits: false; initial-value: 79% } @property --co-s-start-2 { syntax: '<percentage>'; inherits: false; initial-value: 2.92% } @property --co-s-end-2 { syntax: '<percentage>'; inherits: false; initial-value: 22.38% } @property --co-x-2 { syntax: '<percentage>'; inherits: false; initial-value: 15% } @property --co-s-start-3 { syntax: '<percentage>'; inherits: false; initial-value: 3.98% } @property --co-s-end-3 { syntax: '<percentage>'; inherits: false; initial-value: 47.58% } @property --co-x-3 { syntax: '<percentage>'; inherits: false; initial-value: 40% } @property --co-c-3 { syntax: '<color>'; inherits: false; initial-value: hsla(166.10, 94%, 19%, 1) } @property --co-y-3 { syntax: '<percentage>'; inherits: false; initial-value: 104% } @property --co-c-4 { syntax: '<color>'; inherits: false; initial-value: hsla(166.10, 94%, 19%, 1) } @property --co-y-4 { syntax: '<percentage>'; inherits: false; initial-value: 60% } @property --co-s-start-4 { syntax: '<percentage>'; inherits: false; initial-value: 2.39% } @property --co-s-end-4 { syntax: '<percentage>'; inherits: false; initial-value: 29.30% } @property --co-x-4 { syntax: '<percentage>'; inherits: false; initial-value: 0% } @property --co-y-5 { syntax: '<percentage>'; inherits: false; initial-value: 37% } @property --co-x-5 { syntax: '<percentage>'; inherits: false; initial-value: 92% } @property --co-s-start-5 { syntax: '<percentage>'; inherits: false; initial-value: 2.92% } @property --co-s-end-5 { syntax: '<percentage>'; inherits: false; initial-value: 22.38% } @property --co-c-5 { syntax: '<color>'; inherits: false; initial-value: hsla(166.10, 94%, 19%, 1) } @property --co-y-6 { syntax: '<percentage>'; inherits: false; initial-value: 16% } @property --co-x-6 { syntax: '<percentage>'; inherits: false; initial-value: 101% } @property --co-c-6 { syntax: '<color>'; inherits: false; initial-value: hsla(166.10, 94%, 19%, 1) } @property --co-s-start-6 { syntax: '<percentage>'; inherits: false; initial-value: 13.17% } @property --co-s-end-6 { syntax: '<percentage>'; inherits: false; initial-value: 31.74% } @property --co-y-7 { syntax: '<percentage>'; inherits: false; initial-value: 13% } @property --co-s-start-7 { syntax: '<percentage>'; inherits: false; initial-value: 1% } @property --co-s-end-7 { syntax: '<percentage>'; inherits: false; initial-value: 31% } @property --co-c-7 { syntax: '<color>'; inherits: false; initial-value: hsla(166.10, 94%, 19%, 1) } @property --co-x-7 { syntax: '<percentage>'; inherits: false; initial-value: 90% } @property --co-s-start-8 { syntax: '<percentage>'; inherits: false; initial-value: 3.98% } @property --co-s-end-8 { syntax: '<percentage>'; inherits: false; initial-value: 13.10% } @property --co-x-8 { syntax: '<percentage>'; inherits: false; initial-value: 104% } @property --co-y-8 { syntax: '<percentage>'; inherits: false; initial-value: 56% } @property --co-c-8 { syntax: '<color>'; inherits: false; initial-value: hsla(166.10, 94%, 19%, 1) } @property --co-s-start-9 { syntax: '<percentage>'; inherits: false; initial-value: 18.59% } @property --co-s-end-9 { syntax: '<percentage>'; inherits: false; initial-value: 31% } @property --co-y-9 { syntax: '<percentage>'; inherits: false; initial-value: 19% } @property --co-x-9 { syntax: '<percentage>'; inherits: false; initial-value: 97% } @property --co-c-9 { syntax: '<color>'; inherits: false; initial-value: hsla(166.10, 94%, 19%, 1) }
+
+/* ============================================== */
+/* ---   الأكواد الأساسية مع كل التعديلات   --- */
+/* ============================================== */
+
+
+* {
+    font-family: 'poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    scroll-padding-top: 120px;
+}
+
+header {
+    background-color: rgba(20, 20, 30, 0.5);
+    /* backdrop-filter: blur(10px); */ /* (تم التعطيل) هذا السطر يسبب بطء شديد */
+    width: 100%;
+    height: auto;
+    position: fixed;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 200px;
+    transition: 0.5s ease;
+}
+
+.logo {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1.8em;
+    font-weight: 700;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+}
+
+.navigation a {
+    color: #ffffff;
+    padding: 0 20px;
+    text-decoration: none;
+    transition: 0.7s ease;
+    padding-left: 30px;
+    font-weight: 500;
+}
+
+.dark-mode-toggle {
+    cursor: pointer;
+    font-size: 1.2em;
+    margin-left: 20px;
+}
+
+.navigation a:hover {
+    color: #c7c7c7;
+    transform: scale(1.1);
+}
+
+section {
+    padding: 100px 200px
+}
+
+/* (جديد) لا يتم تشغيل الأنيميشن إلا عند وجود كلاس .is-visible */
+.main.is-visible {
+    animation: hero-gradient-animation 2s linear infinite alternate;
+}
+.Skills.is-visible {
+    animation: skills-gradient-animation 10s linear infinite alternate-reverse;
+}
+.courses.is-visible {
+    animation: courses-gradient-animation 10s linear infinite alternate;
+}
+
+
+.main, .Skills, .courses {
+    position: relative;
+    overflow: hidden;
+}
+
+.main {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    --y-0: 16%; --c-0: hsla(265, 73%, 45%, 1); --x-0: 13%; --c-1: hsla(345, 88%, 31%, 0.91); --y-1: 89%; --x-1: 14%; --x-2: 23%; --c-2: hsla(264, 73%, 3%, 1); --y-2: 23%;
+    background-color: hsla(272, 86%, 9%, 1);
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 1288 1288' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E"), radial-gradient(circle at var(--x-0) var(--y-0), var(--c-0) var(--s-start-0), transparent var(--s-end-0)), radial-gradient(circle at var(--x-1) var(--y-1), var(--c-1) var(--s-start-1), transparent var(--s-end-1)), radial-gradient(circle at var(--x-2) var(--y-2), var(--c-2) var(--s-start-2), transparent var(--s-end-2));
+    background-blend-mode: overlay, overlay, normal, normal;
+}
+
+.main > div {
+    z-index: 2;
+}
+
+.main h2 {
+    color: #ffffff;
+    font-size: large;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.main h2 span {
+    color: #ffffff;
+    font-size: large;
+    font-weight: 500;
+}
+
+.main h3 {
+    color: #c70f2eec;
+    font-size: 3em;
+    font-weight: 1500;
+    letter-spacing: 1px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.main-booten {
+    color: #ffffff;
+    letter-spacing: 1px;
+    text-decoration: none;
+    background-color: #054394;
+    font-size: 20px;
+    font-weight: 600;
+    display: inline-block;
+    border-radius: 20px;
+    padding: 0.4375em 1.1875em;
+    margin-bottom: 30px;
+    transition: 0.7s ease;
+}
+
+.main-booten:hover {
+    background-color: #3c0594;
+    transform: scale(1.1);
+}
+
+.socail a {
+    transition: 0.7s ease;
+    color: #ffffff;
+    font-size: 1.1em;
+    padding-right: 15px;
+    margin: 1em;
+}
+
+.socail a:hover {
+    color: #dddddd;
+    transform: scale(1.1);
+}
+
+.Skills {
+    background-color: #f0f0f0;
+    transition: background-color 0.5s ease;
+    --sk-x-0: 49%; --sk-y-0: 47%; --sk-c-0: hsla(178.67, 100%, 50%, 1); --sk-x-1: 49%; --sk-y-1: 47%; --sk-c-1: hsla(178.67, 100%, 50%, 1); --sk-y-2: 64%; --sk-c-2: hsla(335.20, 85%, 54%, 1); --sk-x-2: 51%;
+    background-image: radial-gradient(circle at var(--sk-x-0) var(--sk-y-0), var(--sk-c-0) var(--sk-s-start-0), transparent var(--sk-s-end-0)), radial-gradient(circle at var(--sk-x-1) var(--sk-y-1), var(--sk-c-1) var(--sk-s-start-1), transparent var(--sk-s-end-1)), radial-gradient(circle at var(--sk-x-2) var(--sk-y-2), var(--sk-c-2) var(--sk-s-start-2), transparent var(--sk-s-end-2));
+    background-blend-mode: screen; 
+}
+
+.Skills > * {
+    z-index: 2;
+    position: relative;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+    font-size: 2.2em;
+    font-weight: 600;
+    color: #3d4ee4;
+    transition: color 0.5s ease;
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.card,
+.card-info,
+.courses-card {
+    background-color: rgb(255, 252, 252);
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.card {
+    width: 21.20em;
+    box-shadow: 0 5px 25px rgba(1 1 1 /15%);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px;
+    transition: 0.7s ease;
+}
+
+.card:hover {
+    background-color: #668aec;
+    transform: scale(1.1);
+}
+
+.icon {
+    color: #3d4ee4;
+    font-size: 60px;
+    text-align: left;
+    transition: color 0.5s ease;
+}
+
+.info h3 {
+    text-align: left;
+    color: #000000;
+    font-size: 20px;
+    margin: 15px;
+    transition: color 0.5s ease;
+}
+
+.info p {
+    transition: color 0.5s ease;
+}
+
+.Aboutme {
+    background: linear-gradient(#e9e9e9, #c1cbe0);
+    transition: background 0.5s ease;
+}
+
+.card-info {
+    width: 45%;
+    box-shadow: 0 15px 25px rgba(1 1 1 /18%);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px;
+    transition: 0.7s ease;
+}
+
+.card-info:hover {
+    background-color: #668aec;
+    transform: scale(1.05);
+}
+
+.courses {
+    background-color: #111111;
+    padding: 100px 200px;
+    transition: background-color 0.5s ease;
+    --co-y-0: 93%; --co-x-0: 93%; --co-c-0: hsla(212, 0%, 0%, 1); --co-c-1: hsla(212, 0%, 0%, 1); --co-y-1: 9%; --co-x-1: 26%; --co-c-2: hsla(166.10, 94%, 19%, 1); --co-y-2: 79%; --co-x-2: 15%; --co-x-3: 40%; --co-c-3: hsla(166.10, 94%, 19%, 1); --co-y-3: 104%; --co-c-4: hsla(166.10, 94%, 19%, 1); --co-y-4: 60%; --co-x-4: 0%; --co-y-5: 37%; --co-x-5: 92%; --co-c-5: hsla(166.10, 94%, 19%, 1); --co-y-6: 16%; --co-x-6: 101%; --co-c-6: hsla(166.10, 94%, 19%, 1); --co-y-7: 13%; --co-c-7: hsla(166.10, 94%, 19%, 1); --co-x-7: 90%; --co-x-8: 104%; --co-y-8: 56%; --co-c-8: hsla(166.10, 94%, 19%, 1); --co-y-9: 19%; --co-x-9: 97%; --co-c-9: hsla(166.10, 94%, 19%, 1);
+    background-image: radial-gradient(circle at var(--co-x-0) var(--co-y-0), var(--co-c-0) var(--co-s-start-0), transparent var(--co-s-end-0)), radial-gradient(circle at var(--co-x-1) var(--co-y-1), var(--co-c-1) var(--co-s-start-1), transparent var(--co-s-end-1)), radial-gradient(circle at var(--co-x-2) var(--co-y-2), var(--co-c-2) var(--co-s-start-2), transparent var(--co-s-end-2)), radial-gradient(circle at var(--co-x-3) var(--co-y-3), var(--co-c-3) var(--co-s-start-3), transparent var(--co-s-end-3)), radial-gradient(circle at var(--co-x-4) var(--co-y-4), var(--co-c-4) var(--co-s-start-4), transparent var(--co-s-end-4)), radial-gradient(circle at var(--co-x-5) var(--co-y-5), var(--co-c-5) var(--co-s-start-5), transparent var(--co-s-end-5)), radial-gradient(circle at var(--co-x-6) var(--co-y-6), var(--co-c-6) var(--co-s-start-6), transparent var(--co-s-end-6)), radial-gradient(circle at var(--co-x-7) var(--co-y-7), var(--co-c-7) var(--co-s-start-7), transparent var(--co-s-end-7)), radial-gradient(circle at var(--co-x-8) var(--co-y-8), var(--co-c-8) var(--co-s-start-8), transparent var(--co-s-end-8)), radial-gradient(circle at var(--co-x-9) var(--co-y-9), var(--co-c-9) var(--co-s-start-9), transparent var(--co-s-end-9));
+    background-blend-mode: normal, normal, normal, normal, normal, normal, normal, normal, normal, normal;
+}
+
+.courses > * {
+    z-index: 2;
+    position: relative;
+}
+
+.courses .content {
+    margin-top: 30px;
+}
+
+.courses-card {
+    background-color: #ffffff;
+    border: 1px solid #ffffff;
+    min-height: 14em;
+    width: 20em;
+    overflow: hidden;
+    border-radius: 10px;
+    margin: 10px;
+    transition: 0.8s ease;
+}
+
+.courses-card:hover {
+    transform: scale(1.1);
+}
+
+.courses-image img {
+    width: 100%;
+}
+
+.courses-info {
+    padding: 1em;
+}
+
+.courses-beb {
+    font-size: 0.8em;
+    color: #000;
+    transition: color 0.5s ease;
+}
+
+.courses-title span {
+    transition: color 0.5s ease;
+}
+
+.courses-title {
+    display: flex;
+    justify-content: space-between;
+}
+
+.more-deatils {
+    color: #375699;
+    text-decoration: none;
+}
+
+.more-deatils :hover {
+    color: #5633d6;
+}
+
+.icon-info {
+    color: #3d4ee4;
+    font-size: 40px;
+    text-align: center;
+}
+
+.info-info {
+    text-align: center;
+}
+
+.footer {
+    background-color: #000;
+    color: #faf7f7;
+    padding: 2em;
+    display: flex;
+    justify-content: space-between;
+}
+
+.socail-info a {
+    transition: 0.7s ease;
+    color: #ffffff;
+    font-size: 1.1em;
+    padding-right: 15px;
+    font-weight: 600;
+    margin: 1em;
+}
+
+.socail-info a:hover {
+    color: #fcf8f8;
+    transform: scale(1.1);
+}
+
+.footer-title {
+    font-size: 1.3em;
+    font-weight: 300;
+}
+
+.footer-title span {
+    color: #3a1edb;
+}
+
+/* ============================================== */
+/* ---   تنسيقات الوضع الليلي   --- */
+/* ============================================== */
+body.dark-mode .Skills {
+    background-color: #1a1a2e;
+}
+
+body.dark-mode .Aboutme {
+    background: linear-gradient(#1a1a2e, #16213e);
+}
+
+body.dark-mode .courses {
+     background-color: #0d0d1a;
+}
+
+body.dark-mode .title {
+    color: #a9b0ff;
+}
+
+body.dark-mode .card,
+body.dark-mode .card-info,
+body.dark-mode .courses-card {
+    background-color: #0f1624;
+    color: #e0e0e0;
+}
+
+body.dark-mode .card:hover,
+body.dark-mode .card-info:hover {
+    background-color: #1c2940;
+}
+
+body.dark-mode .info h3,
+body.dark-mode .info p,
+body.dark-mode .card-info strong,
+body.dark-mode .courses-beb,
+body.dark-mode .courses-title span {
+    color: #f1f1f1;
+}
+
+body.dark-mode .icon {
+    color: #a9b0ff;
+}
+
+
+/* ============================================== */
+/* ---   أكواد التجاوب مع الشاشات   --- */
+/* ============================================== */
+
+@media (max-width:1023px) {
+    header {
+        padding: 15px 40px;
+    }
+
+    .navigation a {
+        padding-left: 20px;
+    }
+
+    .title {
+        font-size: 1.8em;
+    }
+
+    section {
+        padding: 80px 40px;
+    }
+
+    .main {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        padding-top: 100px;
+    }
+    
+    .card {
+        width: calc(50% - 30px);
+    }
+
+    .card-info {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .courses {
+        padding: 80px 40px;
+    }
+}
+
+@media (max-width:767px) {
+    header {
+        padding: 10px;
+        flex-direction: column;
+    }
+    
+    .navigation {
+        width: 100%;
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    .navigation a {
+        padding: 5px 8px;
+        font-size: 0.9em;
+    }
+
+    .dark-mode-toggle {
+        margin-left: 8px;
+    }
+
+    body {
+        font-size: 12px;
+    }
+    
+    section {
+        padding: 80px 20px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .courses {
+        padding: 80px 20px;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-title {
+        margin-bottom: 15px;
+    }
+}
+
